@@ -25,7 +25,7 @@ steps:
   - name: project-tests
     image: python:3.12-alpine
     commands:
-      - pip install --no-cache-dir Pillow
+      - pip install --no-cache-dir -r skill/obsidian-gold-image-pipeline/requirements.txt
       - python3 -m unittest discover -s tests -p 'test_*.py'
 
 concurrency: 1
